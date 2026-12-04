@@ -2711,6 +2711,17 @@
           "author": "Judith",
           "category": "3",
           "text": ""
+        },
+        {
+          "id": "186",
+          "project_id": "388",
+          "comment_text": "Dit wordt niet werkelijk gebruikt in achtbanen. Voor trekken worden over het algemeen gewoon kettingen gebruikt (dat is ook duidelijk te horen als je er in zit en omhoog getakeld wordt). Voor remmen worden soms wel magneten gebruikt, maar die werken via een heel ander mechanisme (met Eddy currents).",
+          "comment_type": "general",
+          "created_at": "2026-11-11T13:01:01.621Z",
+          "updated_at": "2026-11-11T13:01:01.621Z",
+          "author": "Nils",
+          "category": "",
+          "text": ""
         }
       ],
       "photo_files": [],
