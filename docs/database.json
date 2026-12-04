@@ -4425,6 +4425,464 @@
         }
       ],
       "instructable_files": []
+    },
+    {
+      "id": "433",
+      "title": "Voetbaldruk meter",
+      "tags": "",
+      "description": "Het idee is dat het de druk van een voetbal meet, maar dat is in dit geval gelimiteerd tot de druk van de pomp",
+      "year": "2025",
+      "category": "",
+      "rating": "1",
+      "curator": "Rens",
+      "project_link": "",
+      "created_at": "2026-12-04T15:31:12.839Z",
+      "updated_at": "2026-12-04T15:31:12.839Z",
+      "student_name": "",
+      "image_urls": "",
+      "video_urls": "[]",
+      "categories": "[]",
+      "comments": [],
+      "photo_files": [],
+      "video_files": [
+        {
+          "name": "video-link-1.txt",
+          "path": "../data/videos/433/video-link-1.txt",
+          "external_url": "https://studio.youtube.com/video/l6hzt_8RCJ4/edit"
+        }
+      ],
+      "instructable_files": []
+    },
+    {
+      "id": "434",
+      "title": "Druk meter",
+      "tags": "",
+      "description": "De druk zorgt voor een kracht die wisselwerkt met een elastiek. Dit zorgt ervoor dat een platform beweegt, waarvan de afstand gemeten wordt",
+      "year": "2025",
+      "category": "",
+      "rating": "3",
+      "curator": "Rens",
+      "project_link": "",
+      "created_at": "2026-12-04T15:34:24.525Z",
+      "updated_at": "2026-12-04T15:34:24.525Z",
+      "student_name": "",
+      "image_urls": "",
+      "video_urls": "[]",
+      "categories": "[]",
+      "comments": [],
+      "photo_files": [],
+      "video_files": [
+        {
+          "name": "video-link-1.txt",
+          "path": "../data/videos/434/video-link-1.txt",
+          "external_url": "https://youtu.be/q4seVzlsU18?si=KuwNfjhznAdG_A5y"
+        }
+      ],
+      "instructable_files": []
+    },
+    {
+      "id": "435",
+      "title": "Dubbelbron sonische interferometer",
+      "tags": "",
+      "description": "Meet de snelheid van het geluid aan de hand van geluidsinterferentie",
+      "year": "2025",
+      "category": "",
+      "rating": "3",
+      "curator": "Rens",
+      "project_link": "",
+      "created_at": "2026-12-04T15:37:44.334Z",
+      "updated_at": "2026-12-04T15:37:44.334Z",
+      "student_name": "",
+      "image_urls": "",
+      "video_urls": "[]",
+      "categories": "[]",
+      "comments": [],
+      "photo_files": [],
+      "video_files": [
+        {
+          "name": "video-link-1.txt",
+          "path": "../data/videos/435/video-link-1.txt",
+          "external_url": "https://youtu.be/EJAXTAJvanI?si=bSgj-bs1Mp6ORJTc"
+        }
+      ],
+      "instructable_files": []
+    },
+    {
+      "id": "436",
+      "title": "De resonerende buis",
+      "tags": "",
+      "description": "Meet de snelheid van het geluid aan de hand van resonantie",
+      "year": "2025",
+      "category": "",
+      "rating": "2",
+      "curator": "Rens",
+      "project_link": "",
+      "created_at": "2026-12-04T15:39:10.461Z",
+      "updated_at": "2026-12-04T15:39:10.461Z",
+      "student_name": "",
+      "image_urls": "",
+      "video_urls": "[]",
+      "categories": "[]",
+      "comments": [],
+      "photo_files": [],
+      "video_files": [
+        {
+          "name": "video-link-1.txt",
+          "path": "../data/videos/436/video-link-1.txt",
+          "external_url": "https://youtu.be/b4oabNa3c6w?si=7iDNavAQFIi_vQHT"
+        }
+      ],
+      "instructable_files": []
+    },
+    {
+      "id": "437",
+      "title": "Thermometer met thermokoppel",
+      "tags": "",
+      "description": "Meet het verschil in temperatuur met behulp van een zelfgemaakt thermokoppel.",
+      "year": "2025",
+      "category": "",
+      "rating": "2",
+      "curator": "Rens",
+      "project_link": "",
+      "created_at": "2026-12-04T15:41:31.783Z",
+      "updated_at": "2026-12-04T15:41:31.783Z",
+      "student_name": "",
+      "image_urls": "",
+      "video_urls": "[]",
+      "categories": "[]",
+      "comments": [],
+      "photo_files": [],
+      "video_files": [
+        {
+          "name": "video-link-1.txt",
+          "path": "../data/videos/437/video-link-1.txt",
+          "external_url": "https://youtu.be/PRNhN3RAuHA?si=EoAhx8vt1zGtTdNn"
+        }
+      ],
+      "instructable_files": []
+    },
+    {
+      "id": "438",
+      "title": "De temperatuur van een vloeistof bepalen",
+      "tags": "",
+      "description": "Meet de temperatuur van een vloeistof (met thermokoppels?) om te weten of je je tong verbrand als de soep te warm is",
+      "year": "2025",
+      "category": "",
+      "rating": "2",
+      "curator": "Rens",
+      "project_link": "",
+      "created_at": "2026-12-04T15:44:23.048Z",
+      "updated_at": "2026-12-04T15:44:23.048Z",
+      "student_name": "",
+      "image_urls": "",
+      "video_urls": "[]",
+      "categories": "[]",
+      "comments": [],
+      "photo_files": [],
+      "video_files": [
+        {
+          "name": "video-link-1.txt",
+          "path": "../data/videos/438/video-link-1.txt",
+          "external_url": "https://youtu.be/xeaM34ecwj0"
+        }
+      ],
+      "instructable_files": []
+    },
+    {
+      "id": "439",
+      "title": "Hot n Cold Junctions",
+      "tags": "",
+      "description": "Bepaald de intensiteit van een lamp aan de hand van de warmte-energie die dit vrijmaakt",
+      "year": "2025",
+      "category": "",
+      "rating": "2",
+      "curator": "Rens",
+      "project_link": "",
+      "created_at": "2026-12-04T15:53:43.814Z",
+      "updated_at": "2026-12-04T15:53:43.814Z",
+      "student_name": "",
+      "image_urls": "",
+      "video_urls": "[]",
+      "categories": "[]",
+      "comments": [],
+      "photo_files": [],
+      "video_files": [
+        {
+          "name": "video-link-1.txt",
+          "path": "../data/videos/439/video-link-1.txt",
+          "external_url": "https://youtube.com/shorts/YM6NgJK0LMM"
+        }
+      ],
+      "instructable_files": []
+    },
+    {
+      "id": "440",
+      "title": "Lichtintensiteit meten met warmte",
+      "tags": "",
+      "description": "Meet het wattage van een lamp door te bepalen hoeveel water doet opwarmen waar de lamp zich in bevindt.",
+      "year": "2025",
+      "category": "",
+      "rating": "3",
+      "curator": "Rens",
+      "project_link": "",
+      "created_at": "2026-12-04T15:58:31.156Z",
+      "updated_at": "2026-12-04T15:58:31.156Z",
+      "student_name": "",
+      "image_urls": "",
+      "video_urls": "[]",
+      "categories": "[]",
+      "comments": [],
+      "photo_files": [],
+      "video_files": [
+        {
+          "name": "video-link-1.txt",
+          "path": "../data/videos/440/video-link-1.txt",
+          "external_url": "https://youtube.com/shorts/_wVxpxQUOcM"
+        }
+      ],
+      "instructable_files": []
+    },
+    {
+      "id": "441",
+      "title": "D.I.V.E.: Dielectric Indicator for Vertical Elevation",
+      "tags": "",
+      "description": "De waterdruk strijd met de luchtdruk in het object. Wanneer de waterdruk hoger wordt, zal er compressie van de lucht in de buis zijn, en komt het water dus hoger. Dit hogere water zorgt voor een andere capaciteit waarde (door een ander dielectricum), en kan dan dus afgelezen worden als de diepte.",
+      "year": "2025",
+      "category": "",
+      "rating": "4",
+      "curator": "Rens",
+      "project_link": "",
+      "created_at": "2026-12-04T16:08:26.497Z",
+      "updated_at": "2026-12-04T16:08:26.497Z",
+      "student_name": "",
+      "image_urls": "",
+      "video_urls": "[]",
+      "categories": "[]",
+      "comments": [],
+      "photo_files": [],
+      "video_files": [
+        {
+          "name": "video-link-1.txt",
+          "path": "../data/videos/441/video-link-1.txt",
+          "external_url": "https://youtu.be/2_QAVwdvu6Y"
+        }
+      ],
+      "instructable_files": []
+    },
+    {
+      "id": "442",
+      "title": "Ultrasone dieptemeter",
+      "tags": "",
+      "description": "Ultrasoon geluid meet de afstand tot het water, waardoor de diepte gemeten kan worden ten opzichte van een referentienaam",
+      "year": "2025",
+      "category": "",
+      "rating": "1",
+      "curator": "Rens",
+      "project_link": "",
+      "created_at": "2026-12-04T16:11:39.811Z",
+      "updated_at": "2026-12-04T16:11:39.811Z",
+      "student_name": "",
+      "image_urls": "",
+      "video_urls": "[]",
+      "categories": "[]",
+      "comments": [],
+      "photo_files": [],
+      "video_files": [
+        {
+          "name": "video-link-1.txt",
+          "path": "../data/videos/442/video-link-1.txt",
+          "external_url": "https://youtu.be/Ul2UCXRlYEE"
+        }
+      ],
+      "instructable_files": []
+    },
+    {
+      "id": "443",
+      "title": "Optische toerenteller",
+      "tags": "",
+      "description": "Meet hoe snel een fietswiel draait doordat een laser telkens geblokkeerd wordt door een spaak, met een bekend aantal spaken.",
+      "year": "2025",
+      "category": "",
+      "rating": "1",
+      "curator": "Rens",
+      "project_link": "",
+      "created_at": "2026-12-04T16:13:13.874Z",
+      "updated_at": "2026-12-04T16:13:13.874Z",
+      "student_name": "",
+      "image_urls": "",
+      "video_urls": "[]",
+      "categories": "[]",
+      "comments": [],
+      "photo_files": [],
+      "video_files": [],
+      "instructable_files": []
+    },
+    {
+      "id": "444",
+      "title": "Treinensnelheid op een wiel",
+      "tags": "",
+      "description": "De snelheid van een wiel wordt bepaald door een op afstand bestuurbare trein te laten rijden op de zijkant van het wiel. Als de trein met dezelfde snelheid rijdt als het wiel, zal hij in de ruimte dus niet bewegen. Als hij te snel gaat, gaat hij langzaam vooruit, wat gedetecteerd wordt, dus zal de snelheid lager gezet worden. Wanneer hij te langzaam gaat zal hij sneller moeten rijden. Door telkens in kleinere stappen sneller en langzamer te rijden zal de snelheid van de trein convergeren naar de snelheid van het wiel, en kan zodoende de snelheid van het wiel bepaald worden.",
+      "year": "2025",
+      "category": "",
+      "rating": "5",
+      "curator": "Rens",
+      "project_link": "",
+      "created_at": "2026-12-04T16:18:36.933Z",
+      "updated_at": "2026-12-04T16:18:36.933Z",
+      "student_name": "",
+      "image_urls": "",
+      "video_urls": "[]",
+      "categories": "[]",
+      "comments": [],
+      "photo_files": [],
+      "video_files": [
+        {
+          "name": "video-link-1.txt",
+          "path": "../data/videos/444/video-link-1.txt",
+          "external_url": "https://youtu.be/vKJGWbgZRuU"
+        }
+      ],
+      "instructable_files": []
+    },
+    {
+      "id": "445",
+      "title": "Regen wip-wap",
+      "tags": "",
+      "description": "Dit meet de regenintensiteit door regen over een gebied te verzamelen, wat dan een wipwap mechanisme met bakjes vult. De frequentie waarmee de bakjes doen omslaan geeft aan hoe veel regen er aan het vallen is",
+      "year": "2025",
+      "category": "",
+      "rating": "4",
+      "curator": "Rens",
+      "project_link": "",
+      "created_at": "2026-12-04T16:34:23.847Z",
+      "updated_at": "2026-12-04T16:34:23.847Z",
+      "student_name": "",
+      "image_urls": "",
+      "video_urls": "[]",
+      "categories": "[]",
+      "comments": [],
+      "photo_files": [],
+      "video_files": [
+        {
+          "name": "video-link-1.txt",
+          "path": "../data/videos/445/video-link-1.txt",
+          "external_url": "https://youtu.be/Xk0ZUbOIGN4"
+        }
+      ],
+      "instructable_files": []
+    },
+    {
+      "id": "446",
+      "title": "Cupjes windmeter",
+      "tags": "",
+      "description": "In een windtunnel bevinden zich een soort cupjes die ontworpen zijn om zo veel mogelijk constant wind te vangen. Dit zorgt ervoor dat deze gaan ronddraaien, waarvan de frequentie gekoppeld is aan de windsnelheid.",
+      "year": "2025",
+      "category": "",
+      "rating": "4",
+      "curator": "Rens",
+      "project_link": "",
+      "created_at": "2026-12-04T16:38:36.404Z",
+      "updated_at": "2026-12-04T16:38:36.404Z",
+      "student_name": "",
+      "image_urls": "",
+      "video_urls": "[]",
+      "categories": "[]",
+      "comments": [],
+      "photo_files": [],
+      "video_files": [
+        {
+          "name": "video-link-1.txt",
+          "path": "../data/videos/446/video-link-1.txt",
+          "external_url": "https://youtube.com/shorts/N5Lo4dcvUnc"
+        },
+        {
+          "name": "video-link-2.txt",
+          "path": "../data/videos/446/video-link-2.txt",
+          "external_url": "https://youtube.com/shorts/CCV1-X6Lb10"
+        }
+      ],
+      "instructable_files": []
+    },
+    {
+      "id": "447",
+      "title": "Huidtemperatuur meten",
+      "tags": "",
+      "description": "Met de hulp van een thermistor wordt de temperatuur van de huid gemeten.",
+      "year": "2025",
+      "category": "",
+      "rating": "2",
+      "curator": "Rens",
+      "project_link": "",
+      "created_at": "2026-12-04T16:44:00.716Z",
+      "updated_at": "2026-12-04T16:44:00.716Z",
+      "student_name": "",
+      "image_urls": "",
+      "video_urls": "[]",
+      "categories": "[]",
+      "comments": [],
+      "photo_files": [],
+      "video_files": [
+        {
+          "name": "video-link-1.txt",
+          "path": "../data/videos/447/video-link-1.txt",
+          "external_url": "https://youtu.be/LRZ-uwFeCiY"
+        }
+      ],
+      "instructable_files": []
+    },
+    {
+      "id": "448",
+      "title": "Huidtemperatuurmeter",
+      "tags": "",
+      "description": "Meet de temperatuur van de huid",
+      "year": "2025",
+      "category": "",
+      "rating": "1",
+      "curator": "Rens",
+      "project_link": "",
+      "created_at": "2026-12-04T16:46:25.937Z",
+      "updated_at": "2026-12-04T16:46:25.937Z",
+      "student_name": "",
+      "image_urls": "",
+      "video_urls": "[]",
+      "categories": "[]",
+      "comments": [],
+      "photo_files": [],
+      "video_files": [
+        {
+          "name": "video-link-1.txt",
+          "path": "../data/videos/448/video-link-1.txt",
+          "external_url": "https://youtube.com/shorts/5lmvtZjpFVg"
+        }
+      ],
+      "instructable_files": []
+    },
+    {
+      "id": "449",
+      "title": "pH van vloeistoffen met een RBG sensor",
+      "tags": "",
+      "description": "Meet de pH door de kleur van een indicator strip te bepalen met behulp van gekleurde LED's en hun reflecties in een donkere ruimte.",
+      "year": "2025",
+      "category": "",
+      "rating": "4",
+      "curator": "Rens",
+      "project_link": "",
+      "created_at": "2026-12-04T16:50:27.686Z",
+      "updated_at": "2026-12-04T16:50:27.686Z",
+      "student_name": "",
+      "image_urls": "",
+      "video_urls": "[]",
+      "categories": "[]",
+      "comments": [],
+      "photo_files": [],
+      "video_files": [
+        {
+          "name": "video-link-1.txt",
+          "path": "../data/videos/449/video-link-1.txt",
+          "external_url": "https://youtube.com/shorts/71Vx5itpfzY"
+        }
+      ],
+      "instructable_files": []
     }
   ]
 }
