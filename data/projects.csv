@@ -192,3 +192,8 @@ Dit project is alleen voor gevorderden, aangezien geavanceerde elektronische sch
 "459","Slingerstopwatch","","Net als met een klassieke slingerklok gaat er een gewicht heen en weer, wat telkens verder wordt getrokken door een groot gewicht, maar telkens 'vast loopt' aan de hand van een escapement mechanisme. Met het aantal keer slingeren en een bekende tijd per slinger kan dan dus de tijd gemeten worden.
 
 Het wordt gebruikt om de duur van een presentatie te meten: van beginnen met praten tot het applaus. Dit wordt gedaan met behulp van een microfoon, om het volume van het geluid te registreren.","2025","","3","Rens","","","","2026-12-11T13:39:55.261Z","2026-12-11T13:39:55.261Z","","","[]","[]"
+"460","Balletjes schietende klok","","Een balletje wordt omhoog geschoten door een solanoid. De hoogte die het bereikt wordt geregistreerd door een afstandssensor. Om een bepaalde hoogte te bereiken zal dat een bepaalde tijd kosten. Aan de hand van de behaalde hoogte kun je dus bepalen hoe lang het duurt tussen het afschieten van het balletje en weer beneden komen. 
+
+Terwijl het balletje onderaan aan komt en weer tot rust komt, zal het andere balletje afgeschoten worden en het proces herhaald worden.
+
+Met behulp van deze bereikte hoogtes kan zodoende de tijd gemeten worden. In dit geval wordt het gebruikt als een stopwatch.","2025","","5","Rens","","","","2026-12-11T14:18:15.041Z","2026-12-11T14:18:15.041Z","","","[]","[]"
